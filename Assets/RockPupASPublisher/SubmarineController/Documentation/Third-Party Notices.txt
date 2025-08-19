@@ -1,0 +1,200 @@
+License Information for HUD, Water Bubbles, and Textures adn Rocks and Modells
+
+
+
+
+
+All Textures,scripts  of this Asset are made by me " Adem Kaya " the Asset Seller , they " ALL ! "  are  own created Textures or Sustance painter Textures.
+
+
+
+0: / ROcks and Modells
+
+Assets created by Adem Kaya(asset Seller) using Blender and textured with Substance Painter:
+
+- The rocks
+- The submarine (U-boat)
+- The models of the charging stations
+
+These models can be used commercially in games, but cannot be sold as standalone models.
+
+
+
+
+
+
+
+1: / Sprites and Textures 
+
+Creator: Adem Kaya
+Substance Painter (https://www.substance3d.com)
+
+
+
+### HUD
+Material Name: HUD
+File Path: RockPupASPuplisher/SubmarineCOntroller/Art/Sprites/HudExample
+Source: Paint
+Created by: Adem Kaya
+License: Commercial use allowed
+
+License Description:
+The HUD was created using Paint.net under a Premium Account and is licensed for commercial use. It is allowed to use, modify, and distribute this HUD in commercial projects
+
+### Water Bubbles
+Material Name: Water Bubbles
+File Path: RockPupASPuplisher/SubmarineCOntroller/Art/Sprites/waterBubbles
+Source: Paint.net 
+Created by: Adem Kaya
+License: Commercial use allowed
+
+License Description:
+The water bubbles were created using Paint.net  It is allowed to use, modify, and distribute these water bubbles in commercial projects
+
+### Textures
+Material Name: Various Textures from Substance Painter Premium account
+File Path: RockPupASPuplisher/SubmarineCOntroller/Art/Textures
+Source: Substance Painter (https://www.substance3d.com)
+Created by: Adem Kaya
+License: Commercial use allowed
+
+License Description:
+The textures were created using Substance Painter under a Premium Account and are licensed for commercial use. 
+It is allowed to use, modify, and distribute these textures in commercial projects, 
+provided that the terms of use of Substance Painter are followed.
+
+
+
+- Substance Painter:https://www.adobe.com/de/ 
+
+
+
+
+
+2:/Audios and Musik
+
+### Background Music
+## soft-presentation-186822
+Clip Name: [soft-presentation-186822.mp3]
+File Path: RockPupASPuplisher/SubmarineCOntroller/Audio/Musik
+Source: Pixabay (https://pixabay.com)
+License: Pixabay License (https://pixabay.com/service/license-summary/)
+
+License Description:
+The clip was obtained from Pixabay and is licensed under the Pixabay License. 
+It is free to use for commercial and non-commercial purposes, and no attribution is required. 
+However, the clip may not be sold or distributed as a standalone product.
+
+
+3./SFX 
+### Underwater Ambience Clip
+Clip Name: [underwater-ambience-6201(1).mp3]
+File Path: RockPupASPuplisher/SubmarineCOntroller/Audio/sfx
+Source: Pixabay (https://pixabay.com)
+License: Pixabay License (https://pixabay.com/service/license-summary/)
+
+License Description:
+The underwater ambiance clip was obtained from Pixabay and is licensed under the Pixabay License. 
+It is free to use for commercial and non-commercial purposes, and no attribution is required. 
+However, the clip may not be sold or distributed as a standalone product.
+
+
+### motor loop 
+Clip Name: [motor-loop1.mp3]
+File Path: RockPupASPuplisher/SubmarineCOntroller/Audio/sfx
+Source: Pixabay (https://pixabay.com)
+License: Pixabay License (https://pixabay.com/service/license-summary/)
+
+License Description:
+The underwater ambiance clip was obtained from Pixabay and is licensed under the Pixabay License. 
+It is free to use for commercial and non-commercial purposes, and no attribution is required. 
+However, the clip may not be sold or distributed as a standalone product.
+
+
+### Motor Sound
+Track Name: [motor-75.flac]
+File Path: RockPupASPuplisher/SubmarineCOntroller/Audio/sfx
+Source: Fruity Loops
+License: Custom License
+
+License Description:
+The motor sound was complete created by me using Fruity Loops standart included tools(no other ,external plugin was used ). There is no external license as the sound was entirely self-created by me Adem Kaya.
+i own Fruity Loops Professional
+Further License Information:
+For questions regarding usage or licensing of the motor sound, please contact the creator.( the Asset Seller Adem Kaya )
+
+
+
+### Dive up and Down Sound
+Track Name: [5-meters-dive-6070.mp3] and for down 5-meters-dive-6070Down.mp3
+File Path: RockPupASPuplisher/SubmarineCOntroller/Audio/sfx
+Source: Pixabay (https://pixabay.com)
+License: Pixabay License (https://pixabay.com/service/license-summary/)
+
+License Description:
+The dive up and down ambiance clip was obtained from Pixabay and is licensed under the Pixabay License. 
+It is free to use for commercial and non-commercial purposes, and no attribution is required. 
+However, the clip may not be sold or distributed as a standalone product.
+
+
+
+### Damage Sound 
+Clip Name: [shipcreaks1Short.wav , shipcreaks1.wav]
+File Path: RockPupASPuplisher/SubmarineCOntroller/Audio/sfx
+Source: Pixabay (https://pixabay.com)
+License: Pixabay License (https://pixabay.com/service/license-summary/)
+
+License Description:
+The shipcreak  clip was obtained from Pixabay and is licensed under the Pixabay License. 
+It is free to use for commercial and non-commercial purposes, and no attribution is required. 
+However, the clip may not be sold or distributed as a standalone product.
+
+
+
+
+### Fill Sound 
+Clip Name: [switcher-onoff-sound-effect-203801]
+File Path: RockPupASPuplisher/SubmarineCOntroller/Audio/sfx
+Source: Pixabay (https://pixabay.com)
+License: Pixabay License (https://pixabay.com/service/license-summary/)
+
+License Description:
+The Fill  clip was obtained from Pixabay and is licensed under the Pixabay License. 
+It is free to use for commercial and non-commercial purposes, and no attribution is required. 
+However, the clip may not be sold or distributed as a standalone product.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

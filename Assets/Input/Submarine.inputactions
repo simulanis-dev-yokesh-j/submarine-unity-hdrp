@@ -1,0 +1,134 @@
+{
+    "name": "Submarine",
+    "maps": [
+        {
+            "name": "SubmarineActions",
+            "id": "0e7b7c85-c6ab-49a1-beff-6b9ba899fabe",
+            "actions": [
+                {
+                    "name": "Forward/Backward",
+                    "type": "Value",
+                    "id": "f70931a3-e033-41c6-8862-0923632763fd",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "Turn Left/Right",
+                    "type": "Value",
+                    "id": "275b7521-2fdc-421f-bd69-c1f4d88e9559",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "Dive Up",
+                    "type": "Button",
+                    "id": "7aba2be8-4d37-4bec-a0bc-d0460d078a4c",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Dive Down",
+                    "type": "Button",
+                    "id": "b4aeb57c-f8e6-4478-9e2d-44ed0f31c277",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Turbo",
+                    "type": "Button",
+                    "id": "f44cd699-7853-4dd5-a4d2-d4b6fd75b965",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                },
+                {
+                    "name": "Lateral Movement",
+                    "type": "Value",
+                    "id": "075c41a6-c438-485d-9b4b-9542cced8ab2",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "b739f9a5-332b-4705-b577-e8065ae0de88",
+                    "path": "<HID::Thrustmaster T.16000M>/stick/y",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Forward/Backward",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "03fc3a0b-d925-4200-8d42-2b99a3edb08a",
+                    "path": "<HID::Thrustmaster T.16000M>/rz",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Turn Left/Right",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "7dace74a-aa21-4fd7-9fa4-55fe7cc10bdf",
+                    "path": "<HID::Thrustmaster T.16000M>/button3",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Dive Up",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9c1a0270-72bb-42a0-ab75-5d8c4158ec68",
+                    "path": "<HID::Thrustmaster T.16000M>/button4",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Dive Down",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "ed08f7ea-b086-4438-9d18-b12f2e7f74a4",
+                    "path": "<HID::Thrustmaster T.16000M>/button2",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Turbo",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "147cfb85-4335-474c-973f-552746cb8d42",
+                    "path": "<HID::Thrustmaster T.16000M>/stick/x",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Lateral Movement",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

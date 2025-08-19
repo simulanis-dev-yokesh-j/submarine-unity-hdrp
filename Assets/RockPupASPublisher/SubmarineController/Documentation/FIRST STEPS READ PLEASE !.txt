@@ -1,0 +1,29 @@
+The Water System is HDRP Unity 2022.3.11f1.
+
+So the system is from Unity and in this asset is water then for demonstration.
+
+To get water:
+
+
+1.Import TMP(TextMeshPro) if it offers and,open Scene "RockyController"
+( You can find the scene at RockPupASPuplisher/SubmarineController/Demo)
+2. Import TMP if not done  (TextMeshPro)
+
+
+IMPORTANT !  for your water 
+
+
+3. Enable your HDRP Water in Unity 2022
+(Click to "OceanandSurface" gameobject - (you find it in hierarchy under Environment - Ocean and Surface )
+ then you see WaterSurface Script on it.
+
+4.Click on open,and activate Water in Unity HDRP setting.
+
+ ** OR go to your HDRP Settings under **
+Edit-Project Settings - Quality - HDRP
+Scrool down until you find "Water" and enable it.
+
+
+
+
+Now a Ocean Plane should appear and you should be ready.
